@@ -1,0 +1,22 @@
+{
+  "name": "Teletext", "version": "1.1", "screen": "4:3", "font": "bedstead.otf", "settingsName": "100 Settings",
+  "background": { "color": "#000000", "image": "page.png" },
+  "clock": { "x": 1350, "y": 62, "size": 56, "color": "#ffff00", "align": "right" },
+  "page":  { "x": 90, "y": 62, "size": 56, "color": "#ffffff" },
+  "date":  { "x": 330, "y": 62, "size": 56, "color": "#00ff00" },
+  "apps":  { "layout": "list", "x": 72, "y": 292, "width": 700, "rowHeight": 58, "size": 56, "color": "#ffffff", "pages": 101, "numberColor": "#ffff00",
+             "selected": { "color": "#000000", "background": "#00ffff" } },
+  "picture": { "x": 846, "y": 418, "width": 450, "height": 450, "teletext": true, "settings": "sun.png" },
+  "settingsButton": { "x": 926, "y": 1002, "size": 60, "corner": 0, "image": "gear.png", "textSize": 56, "color": "#00ff00", "selected": { "color": "#000000", "background": "#00ffff" } },
+  "menu":  { "x": 72, "y": 292, "width": 1296, "rowHeight": 62, "size": 56, "color": "#ffffff", "background": "#0000ff",
+             "title": { "x": 90, "y": 150, "size": 100, "color": "#ffff00" },
+             "selected": { "color": "#0000ff", "background": "#ffff00" } },
+  "options": { "x": 740, "y": 292, "width": 620, "background": "#0000ff", "border": "#ffffff", "borderWidth": 6 },
+  "controlCenter": { "x": 0, "y": 0, "width": 1440, "height": 1080, "background": "#000000", "dim": 1, "open": "fade",
+             "title": { "x": 90, "y": 130, "size": 100, "color": "#ffff00", "idle": "Control" },
+             "date":  { "x": 90, "y": 62, "size": 56, "color": "#00ff00" },
+             "clock": { "x": 1350, "y": 62, "size": 56, "color": "#ffff00", "align": "right" },
+             "buttons": { "columns": 1, "x": 72, "y": 292, "width": 1296, "height": 68, "gap": 0, "textX": 18, "size": 56, "color": "#ffffff", "valueColor": "#00ffff", "background": "#0000ff", "selected": { "color": "#0000ff", "background": "#ffff00" } },
+             "note": { "y": 920, "color": "#00ff00", "background": "#000000" } },
+  "credits": { "Creator": "hertn", "Font": "Ben Harris" }
+}
